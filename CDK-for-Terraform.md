@@ -124,6 +124,3 @@ OR
 We can deploy
 
 `cdktf deploy`
-
-## Now time to watch Real Demo:  
-[CDK-Demo-CLICK-HERE](https://asciinema.org/a/349186)

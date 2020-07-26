@@ -41,15 +41,15 @@ Once the installation is done you can check the cdktf installation via cdktf
   cdktf get [OPTIONS]      Generate CDK Constructs for Terraform providers and modules.
   cdktf init [OPTIONS]     Create a new cdktf project from a template.
   cdktf login              Retrieves an API token to connect to Terraform Cloud.
-  cdktf synth [OPTIONS]    Synthesizes Terraform code for the given app in a directory.                                                                                                                                  [aliases: synthesize]
+  cdktf synth [OPTIONS]    Synthesizes Terraform code for the given app in a directory.                                                                                                                                  [aliases: synthesize]`
 
-Options:
+`Options:
   --version          Show version number                                                                                                                                                                                             [boolean]
   --disable-logging  Dont write log files. Supported using the env CDKTF_DISABLE_LOGGING.                                                                                                                            [boolean] [default: true]
   --log-level        Which log level should be written. Only supported via setting the env CDKTF_LOG_LEVEL                                                                                                                            [string]
-  -h, --help         Show help                                                                                                                                                                                                       [boolean]
+  -h, --help         Show help                                                                                                                                                                                                       [boolean]`
 
-Options can be specified via environment variables with the "CDKTF_" prefix (e.g. "CDKTF_OUTPUT")`
+`Options can be specified via environment variables with the "CDKTF_" prefix (e.g. "CDKTF_OUTPUT")`
 
 ### Initialize a New Project
 Some sample project work we will create a project where we will deploy Nginx on top of Docker using cdktf and Python3. For the Typescript example please check terraform-cdk.

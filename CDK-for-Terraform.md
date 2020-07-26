@@ -85,9 +85,9 @@ First import the Docker provider, this means the imports is local directory crea
 
 followed by following code:
 
-`docker_image = Image(self, 'nginx-latest', name='nginx:latest', keep_locally=False)
+`docker_image = Image(self, 'nginx-latest', name='nginx:latest', keep_locally=False)`
 
-Container(self, 'nginx-cdktf', name='nginx-python-cdktf',
+`Container(self, 'nginx-cdktf', name='nginx-python-cdktf',
                   image=docker_image.name, ports=[
                       {
                           'internal': 80,

@@ -33,6 +33,7 @@ The example for getting started uses TypeScript. Begin by installing Node.js, ya
 `$ npm install -g cdktf-cli`
 
 Once the installation is done you can check the cdktf installation via cdktf
+
 `Commands:
   cdktf deploy [OPTIONS]   Deploy the given stack
   cdktf destroy [OPTIONS]  Destroy the given stack
@@ -48,8 +49,7 @@ Options:
   --log-level        Which log level should be written. Only supported via setting the env CDKTF_LOG_LEVEL                                                                                                                            [string]
   -h, --help         Show help                                                                                                                                                                                                       [boolean]
 
-Options can be specified via environment variables with the "CDKTF_" prefix (e.g. "CDKTF_OUTPUT")
-`
+Options can be specified via environment variables with the "CDKTF_" prefix (e.g. "CDKTF_OUTPUT")`
 
 ### Initialize a New Project
 Some sample project work we will create a project where we will deploy Nginx on top of Docker using cdktf and Python3. For the Typescript example please check terraform-cdk.
@@ -62,9 +62,7 @@ Initialize the project with the init command. We will use the --local flag so th
 
 Make sure you pass python and not python3 else you will get below error
 
-`Invalid values:
-  Argument: template, Given: "python3", Choices: "python", "typescript"
-`
+`Invalid values: Argument: template, Given: "python3", Choices: "python", "typescript"`
 
 cdktf will generate the template for us, in our case, we will be using docker to get Nginx running so make sure to change the provider in cdktf.json
 
@@ -84,7 +82,9 @@ Now add your code in main.py file for building Docker
 First import the Docker provider, this means the imports is local directory created by above command
 
 `from imports.docker import Image, Container`
+
 followed by following code:
+
 `docker_image = Image(self, 'nginx-latest', name='nginx:latest', keep_locally=False)
 
 Container(self, 'nginx-cdktf', name='nginx-python-cdktf',

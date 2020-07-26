@@ -11,6 +11,8 @@ Terraform collaborated with AWS and their Cloud Development Kit (CDK) team to su
 
 [Terraform Flow with HCL,Python](https://www.datocms-assets.com/2885/1594922228-cdk-providers.png?fit=max&fm=png&q=80&w=1500)
 
+![Terraform-CDK-Flow](https://www.datocms-assets.com/2885/1594922228-cdk-providers.png?fit=max&fm=png&q=80&w=1500)
+
 Install cdktf
 To install the most recent stable release of cdktf, use npm.
 npm install --global cdktf-cli
